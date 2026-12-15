@@ -380,7 +380,7 @@ In this section, you will be deploying the application to Okteto.
 
 Deploying your application enable you and other people access it through it's unique URL address. Your application is inaccessible by other people since it runs only on your machine's localhost. Also, deploying it on a cloud server like Okteto enables your application to run on the HTTPs service.
 
-Create an account on [Okteto](https://cloud.okteto.com) if you do not have one setup. Additionally, [Install the Okteto CLI](https://okteto.com/docs/getting-started#step-2-install-the-okteto-cli) on your machine.
+Create an account on [Okteto](https://cloud.okteto.com) if you do not have one setup. Additionally, [Install the Okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/) on your machine.
 
 
 Before proceeding, create a _.gitignore_ file in the project folder to prevent checking in the "venv" folder to git:
@@ -438,7 +438,7 @@ services:
 
 In the manifest file above, you defined your application's name and the services your app is made up of, fastapi. The fastapi service exposes your application via the port `8080` to a public HTTPs endpoint with a valid certificate. The service also allocates itself with 100 mili CPUs and 128Mi of memory. Replace **DOCKERHUBUSERNAME** in the file above with your docker hub username.
 
-> Okteto has a reference page on [https://okteto.com/docs/reference/stacks](Okteto Stacks Manifest).
+> Okteto has a reference page on [https://www.okteto.com/docs/reference/docker-compose/](Okteto Stacks Manifest).
 
 With the manifest in place, create a Dockerfile to house the build instruction for the application. Dockerfile contains build instruction for images to be deployed on Okteto.
 
@@ -494,6 +494,6 @@ In this article, you built a CRUD recipe application and deployed it to Okteto.
 
 You witnessed the simplicity and ease of deployment of application using Okteto and how fast and simple it is to build FastAPI applications. 
 
-The application can also be deployed directly to Okteto from a GitHub repository by following this [Step By Step Guide](https://okteto.com/docs/cloud/deploy-from-git/index.html).
+The application can also be deployed directly to Okteto from a GitHub repository by following this [Step By Step Guide](https://www.okteto.com/docs/application-environments/deploy/#deploying-from-the-okteto-ui).
 
 The code used in this article can be found in [GitHub](https://github.com/okteto/fastapi-crud).

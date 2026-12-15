@@ -68,7 +68,7 @@ Great, you're getting closer to experience getting back your traditional inner d
 
 ## Step 3: Create an Okteto Manifest
 
-Before you can start using Okteto, you need to create a[ YAML manifest](https://okteto.com/docs/reference/manifest/index.html) required to activate your development environment.
+Before you can start using Okteto, you need to create a[ YAML manifest](https://www.okteto.com/docs/reference/okteto-manifest/) required to activate your development environment.
 
 You don't have to learn how to create an Okteto manifest yet. Instead, use the Okteto CLI, which will ask you to pick an existing deployment in your Kubernetes cluster (this is why you started by deploying the application). Based on the code you have, the CLI generates a manifest. So, run the following command:
 
@@ -81,7 +81,7 @@ You should see an output like this one:
 ```
 This command walks you through creating an okteto manifest.
 It only covers the most common items, and tries to guess sensible defaults.
-See https://okteto.com/docs/reference/manifest for the official documentation about the okteto manifest.
+See https://www.okteto.com/docs/reference/okteto-manifest/ for the official documentation about the okteto manifest.
 Use the arrow keys to navigate: ↓ ↑ → ←
 Select the deployment you want to develop:
   ▸ hello-world
@@ -111,11 +111,11 @@ persistentVolume:
 Without explaining every line of the above manifest, let me highlight and explain a few of them:
 
 * `name`: the name of the Kubernetes deployment you want to put on "development mode."
-* `image`: the[ image](https://okteto.com/docs/reference/development-environment) used by the development container
+* `image`: the[ image](https://www.okteto.com/docs/application-environments/develop/) used by the development container
 * `command`: the start command of the development container
 * `forward`: a list of ports to forward from your development container.
 
-You can get more details about the Okteto manifest at our[ official documentation site](https://okteto.com/docs/reference/manifest/index.html).
+You can get more details about the Okteto manifest at our[ official documentation site](https://www.okteto.com/docs/reference/okteto-manifest/).
 
 ## Step 4: Activate Your Development Container
 

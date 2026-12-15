@@ -9,7 +9,7 @@ You will learn about the Github actions created by Okteto and how you can use th
 
 ## Why Automate Your Workflow?
 
-The [Okteto CLI](https://okteto.com/docs/getting-started/installation/index.html) does a fantastic job at simplifying the process of working with your Okteto resources. However, over time, executing commands to build and deploy your docker image to the Okteto cloud after major changes could become repetitive and tiring.
+The [Okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/) does a fantastic job at simplifying the process of working with your Okteto resources. However, over time, executing commands to build and deploy your docker image to the Okteto cloud after major changes could become repetitive and tiring.
 
 According to [Google’s SRE](https://sre.google/) practices, a way to [eliminate the toil time](https://sre.google/sre-book/eliminating-toil/) resulting from such operations is to automate the execution of such commands through the use of a script, or an external automation service.
 
@@ -21,7 +21,7 @@ In order to follow along with this tutorial, it is expected that you satisfy the
 
 
 - Have an [Okteto Cloud](https://okteto.com/) Account.
-- Have the [Okteto CLI](https://okteto.com/docs/getting-started/installation/index.html) installed on your machine.
+- Have the [Okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/) installed on your machine.
 - Have a [GitHub account](https://github.com/) with [Git](https://git-scm.com/) installed on your machine.
 - Have an understanding of the [Python](https://www.python.org/) programming language, with an installation of [python](https://www.python.org/) on your machine.
 - Have an installation of [Docker](https://www.docker.com/) on your machine.
@@ -197,7 +197,7 @@ jobs:
          run: pip install -r requirements.txt
 ```
 
-Next, to begin automating the deployment process of the docker image to okteto, you need to create a [personal access token](https://okteto.com/docs/cloud/personal-access-tokens/index.html). This token would be used with the [okteto-login](https://github.com/okteto/login) action to create a session between the workflow build and your namespace. The steps below explains the process of creating an okteto personal access token through your Okteto cloud dashboard.
+Next, to begin automating the deployment process of the docker image to okteto, you need to create a [personal access token](https://www.okteto.com/docs/user-settings/personal-access-tokens/). This token would be used with the [okteto-login](https://github.com/okteto/login) action to create a session between the workflow build and your namespace. The steps below explains the process of creating an okteto personal access token through your Okteto cloud dashboard.
 
 1. From the developer settings section of the settings page within your Okteto dashboard, click the **New Token** button to generate a new token. 
 
@@ -205,14 +205,14 @@ Next, to begin automating the deployment process of the docker image to okteto, 
 
 After generating the token above, the token would be displayed to you in the dashboard. You would store it in a [GitHub secret](/home/iamnwani/Desktop/articles/okteto/blog-proposals/automated-deployments-using-github-actions.md) next. 
 
-> If you encounter an error while generating the token, see the [Personal Access Token](https://okteto.com/docs/cloud/personal-access-tokens/index.html) section of the Okteto developer documentation for more in-depth details on how to create a personal access token.
+> If you encounter an error while generating the token, see the [Personal Access Token](https://www.okteto.com/docs/user-settings/personal-access-tokens/) section of the Okteto developer documentation for more in-depth details on how to create a personal access token.
 
 2. From the forked repository, navigate to the **Settings** tab. Click the **Secrets** column within the left navigation bar, then click on the **New Repository Secrets** to create a new secret having `OKTETO_TOKEN` as the secret name and the previously generated okteto token as it's value. 
 
 ![Create personal access token](github-secret.png)
 
 
-Add the code block below into the `ci.yml` file. The code block contains a new step that uses the [okteto-login](https://github.com/okteto/login) action with your okteto [personal access token](https://okteto.com/docs/cloud/personal-access-tokens/index.html) in the step’s environment variables to create a session between your okteto account, and the current workflow build.
+Add the code block below into the `ci.yml` file. The code block contains a new step that uses the [okteto-login](https://github.com/okteto/login) action with your okteto [personal access token](https://www.okteto.com/docs/user-settings/personal-access-tokens/) in the step’s environment variables to create a session between your okteto account, and the current workflow build.
 
 
 ```yaml

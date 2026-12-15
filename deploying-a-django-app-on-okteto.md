@@ -671,7 +671,7 @@ Here were are assigning the views we created to routes:
 
 Now we will  be deploying our API and to  Okteto Cloud.
 
-After [Installing Okteto CLI](https://okteto.com/docs/getting-started/installation/index.html).
+After [Installing Okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/).
 
 Sign up for a [free Okteto Cloud account](https://cloud.okteto.com) and then run this command;
 

@@ -4,7 +4,7 @@
 
 **[Flask](https://flask.palletsprojects.com/en/2.0.x/)** is an open source web microframework built with Python. It is straightforward, easy to understand, and is used to build web applications and also APIs. 
 
-In this article, you'll be building a TODO list application directly in Okteto using the [Okteto Development Environment](https://okteto.com/docs/reference/development-environment/) with the Flask framework and ReactJS library.
+In this article, you'll be building a TODO list application directly in Okteto using the [Okteto Development Environment](https://www.okteto.com/docs/application-environments/develop/) with the Flask framework and ReactJS library.
  
 Remote development with Okteto doesn't require an active docker session. Instead, we provide you a persistent volume, instant file synchronization, and an accessible public endpoint to view your application changes as you develop your application locally.
 <!-- more -->
@@ -181,7 +181,7 @@ Your React application is now running and can be accessed at [http://localhost:8
 
 ## Build application in Okteto
 
-First, you have to [install  Okteto CLI](https://okteto.com/docs/getting-started/installation/) to access Okteto's development environment.
+First, you have to [install  Okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/) to access Okteto's development environment.
 
 Next, log in to Okteto Cloud from your CLI:
 
